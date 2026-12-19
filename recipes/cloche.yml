@@ -10,9 +10,9 @@ modules:
       NAME: Cloche
       PRETTY_NAME: Cloche 45 (Ascent)
       LOGO: system-logo-white
-      HOME_URL: https://github.com/augustofmarques
-      BUG_REPORT_URL: https://github.com/augustofmarques/cloche/issues
-      SUPPORT_URL: https://github.com/augustofmarques/cloche
+      HOME_URL: https://clocheproject.com/
+      BUG_REPORT_URL: https://clocheproject.com/
+      SUPPORT_URL: https://clocheproject.com/
       DEFAULT_HOSTNAME: cloche
 
   - type: files
