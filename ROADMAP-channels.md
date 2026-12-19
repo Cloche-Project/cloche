@@ -20,6 +20,13 @@ entre elas) fazem. Evita arrastar mudanças ainda incompletas.
 
 ## Cloche 45 = "Ascent"
 
+**Atualização 2026-12-19:** o 45 entrou direto nas receitas principais, sem passar pelo canal `next`
+(decisão do Augusto: o prazo estourou, o `base-main:45` existe desde 2026-10-14 e o Bazzite `stable`
+já está no 45). O `cloche.yml` e os `standard-*.yml` usam `image-version: 45`; o `cloche-xe` foi para
+`stable-45` como "Cloche Xe 45 (Steamroller)". O `rpm-repo` publica `cloche/45/` ao lado de `cloche/44/`.
+O modelo de canais abaixo continua valendo para o 46; o "Bloqueio atual" e os "Passos" descrevem o
+plano original e ficam como referência.
+
 ## Bloqueio atual (checado em 2026-09-27)
 
 - `quay.io/fedora-ostree-desktops/base-atomic` **já tem tags `45.*`** (Fedora compôs o beta).
